@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SRC Sports Academy at Pentecost University">
+  <title>Book Online | SRC Sports Academy</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <a class="brand" href="index.html">SRC <span>SPORTS ACADEMY</span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">☰ <span class="sr-only">Toggle navigation</span></button>
+  <nav id="main-nav" class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a>
+<a href="blog.html">Blog</a>
+<a href="register.html">Register</a>
+<a href="about.html">About</a>
+<a href="activities.html">New Activities</a>
+<a href="book.html">Book Online</a>
+<a href="events.html">Events</a>
+<a href="contact.html">Contact</a></nav>
+</header>
+<div class="utility"><label for="page-search">Search this page</label><input id="page-search" type="search" placeholder="Type to find text"><span id="view-count" aria-live="polite"></span></div>
+<main id="main">
+<section class="page-hero"><p class="eyebrow">YOUR NEXT SESSION STARTS HERE</p><h1>Book a session</h1><p>Send a booking request. Online payments are not enabled in this project prototype.</p></section>
+<section class="section form-wrap"><form class="site-form" action="mailto:srcsportsacademy@example.com" method="post" enctype="text/plain">
+<label for="book-name">Full name</label><input id="book-name" name="Full name" autocomplete="name" required>
+<label for="book-email">Email address</label><input id="book-email" type="email" name="Email" autocomplete="email" required>
+<label for="book-sport">Choose a sport</label><select id="book-sport" name="Sport" required><option value="">Select a sport</option><option>Football</option><option>Rugby</option><option>Ballet</option><option>Table tennis</option><option>Handball</option><option>Gymnastics</option><option>Wrestling</option><option>Taekwondo</option><option>Judo</option><option>Volleyball</option></select>
+<label for="book-date">Preferred date</label><input id="book-date" type="date" name="Preferred date" required>
+<label for="book-notes">Accessibility needs or additional information</label><textarea id="book-notes" name="Additional information" rows="4"></textarea>
+<label class="check"><input type="checkbox" required> I confirm that the information provided is correct.</label>
+<button class="button" type="submit">Send booking request</button></form></section>
+</main>
+<footer class="site-footer"><p><strong>SRC Sports Academy</strong> · Pentecost University</p><p>Excellence · Teamwork · Sportsmanship</p><div class="social"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">X / Twitter</a></div><p class="small">Student project prototype. Replace placeholder contact details and links with verified academy information.</p></footer>
+</body>
+</html>
